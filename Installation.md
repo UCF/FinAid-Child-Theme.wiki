@@ -7,21 +7,23 @@
 
 ## Installation requirements
 
-This theme is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This theme is developed and tested against WordPress 5.2.2+ and PHP 7.0+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
 ### Required Plugins
 These plugins *must* be activated for the theme to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
+
+TODO anything else?
 
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+TODO
 
 -----
 
@@ -37,7 +39,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via standard (manual) installation**
 
-      Download the theme .zip file here: [https://github.com/UCF/{{My-Project}}/archive/master.zip](https://github.com/UCF/{{My-Project}}/archive/master.zip)
+      Download the theme .zip file here: [https://github.com/UCF/FinAid-Child-Theme/archive/master.zip](https://github.com/UCF/FinAid-Child-Theme/archive/master.zip)
 
       This theme can be installed via traditional installation methods if desired.  After downloading the latest theme .zip file onto your computer, [follow the steps on this page](https://codex.wordpress.org/Using_Themes#Adding_New_Themes).
 
@@ -45,7 +47,7 @@ Before getting started: make sure you've satisfied all the [installation require
 
     - **via [WP-CLI](http://wp-cli.org/)**
 
-      `$ wp theme install https://github.com/UCF/{{My-Project}}/archive/master.zip`
+      `$ wp theme install https://github.com/UCF/FinAid-Child-Theme/archive/master.zip`
 
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/theme/install/) for more information.
 2. Activate the theme: from your site's admin, navigate to Appearance > Themes, hover over the theme's thumbnail, and click the "Activate" button that appears.
@@ -61,9 +63,12 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-* {{IF ACF IS REQUIRED:}} [Download this theme's ACF config file](https://github.com/UCF/{{My-Project}}/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
-* {{IF A STATIC FRONT PAGE IS REQUIRED/EXPECTED:}} Create and set a static front page under Settings > Reading.
-* {{Include instructions on assigning header/footer menus here, as needed}}
-* {{IF THEME UTILIZES PREMIUM WEBFONTS:}}If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+TODO if this theme should not use the parent theme ACF config, specify in the first bullet below
+TODO if other menu locations are added besides the Header Menu location, specify them in the menu instructions below
 
-{{Add any additional bullet points as necessary}}
+* [Download this theme's ACF config file](https://github.com/UCF/FinAid-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
+* Create and set a static front page under Settings > Reading.
+* If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
+* Under Appearance > Menus, create and assign a new menu to the "Header Menu" display location.
+* Assign content to the site footer using widgets, under Appearance > Widgets.
+* Configure other site-specific settings from the Theme Customizer.

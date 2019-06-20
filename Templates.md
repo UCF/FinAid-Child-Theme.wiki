@@ -1,3 +1,9 @@
+# This page is a work in progress.  Please check back later.
+
+TODO
+
+-----
+
 This theme provides the templates listed below, which you can use to style posts, pages, or other custom post types.
 
 ## Navigation
