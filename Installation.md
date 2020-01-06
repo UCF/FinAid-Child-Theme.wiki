@@ -16,8 +16,6 @@ These plugins *must* be activated for the theme to function properly.
 
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
 
-TODO anything else?
-
 ### Supported Plugins
 The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
 
