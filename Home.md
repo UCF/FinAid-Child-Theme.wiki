@@ -12,12 +12,12 @@ Welcome to the FinAid Child Theme wiki! This documentation is intended for anyon
 
 ![FinAid-Child-Theme Homepage Screenshot](https://raw.githubusercontent.com/wiki/UCF/FinAid-Child-Theme/img/finaid-child-theme-screenshot.jpg)
 
-The FinAid Child Theme is a WordPress theme developed by UCF Web Communications, built for the UCF Office of Student Financial Assistance (Financial Aid) website.
+The FinAid Child Theme is a WordPress theme developed by UCF Web Communications in collaboration with the Office of Student Financial Assistance, built specifically for the front-facing Student Financial Assistance website.  It is dependent on the [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme), and is intended to be used in conjunction with the [FinAid Utilities plugin](https://github.com/UCF/FinAid-Utilities).
 
 This theme is built using the [Athena Framework](https://ucf.github.io/Athena-Framework/), a front-end web framework that provides mobile-first responsive styles tailored to UCF's brand guidelines.  We strongly recommend that both content editors and developers familiarize themselves with the Athena Framework to better understand this theme and how to style content using it.
 
 ### Project goals
-This theme was built as part of the Financial Aid website redesign in 2019.  It provides an updated look+feel, improved consistency with UCF's visual brand, and templates and style utilities that make it easier to build content that is more easily findable and accessible by students.
+This theme was built as part of the Financial Aid website redesign in 2020.  It provides an updated look+feel, improved consistency with UCF's visual brand, and templates and style utilities that make it easier to build content that is more easily findable and accessible by students.
 
 ### Should I use this theme on my site?
 This theme is designed to be used as-is, without customizations or overrides, specifically for the UCF Financial Aid website. **It should not be used on any other WordPress site.**
