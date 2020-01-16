@@ -28,9 +28,7 @@ For more information on how these plugins are extended in this theme, please see
 
 - Athena Shortcodes
 - TinyMCE Advanced
-- UCF Document Plugin
 - UCF FAQ Custom Post Type
-- UCF Post List Shortcode
 - UCF Section
 - Yoast SEO
 
