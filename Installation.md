@@ -36,7 +36,9 @@ For more information on how these plugins are extended in this theme, please see
 Plugins listed below aren't technically required for the Financial Aid site to run, and don't have explicit extensions or overrides in this theme, but provide expected functionality or other helpful utilities.  A plugin does not have to be listed here to be compatible with this theme.
 
 - Automatic Section Menu Shortcodes
+- UCF Document Plugin
 - UCF Events
+- UCF Post List Shortcode
 - UCF Spotlights
 - WP Shortcode Interface
 
