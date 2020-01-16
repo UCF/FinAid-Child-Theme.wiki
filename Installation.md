@@ -11,17 +11,36 @@ This theme is developed and tested against WordPress 5.2.2+ and PHP 7.0+.
 
 While this theme should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
+### Parent Theme
+The [UCF WordPress Theme](https://github.com/UCF/UCF-WordPress-Theme/) *must* be installed for this child theme to function properly.
+
 ### Required Plugins
 These plugins *must* be activated for the theme to function properly.
 
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/)
+- Advanced Custom Fields: Font Awesome
+- FinAid Utilities
 
 ### Supported Plugins
-The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  These plugins are not technically required on sites running this theme, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with this theme.
+The plugins listed below are extended upon in this theme--this may include custom layouts for feeds, style modifications, etc.  While these plugins are intended to be activated on the Financial Aid website, they are not technically required.  A plugin does not have to be listed here to be compatible with this theme.
 
 For more information on how these plugins are extended in this theme, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
 
-TODO
+- Athena Shortcodes
+- TinyMCE Advanced
+- UCF Document Plugin
+- UCF FAQ Custom Post Type
+- UCF Post List Shortcode
+- UCF Section
+- Yoast SEO
+
+### Other Recommended Plugins
+Plugins listed below aren't technically required for the Financial Aid site to run, and don't have explicit extensions or overrides in this theme, but provide expected functionality or other helpful utilities.  A plugin does not have to be listed here to be compatible with this theme.
+
+- Automatic Section Menu Shortcodes
+- UCF Events
+- UCF Spotlights
+- WP Shortcode Interface
 
 -----
 
@@ -61,12 +80,13 @@ That's it! Now you're ready to start adding content.
 
 After [installing this theme](#installation-instructions), you should perform the following configuration steps:
 
-TODO if this theme should not use the parent theme ACF config, specify in the first bullet below
-TODO if other menu locations are added besides the Header Menu location, specify them in the menu instructions below
-
-* [Download this theme's ACF config file](https://github.com/UCF/FinAid-Child-Theme/blob/master/dev/acf-export.json), and import field groups using the ACF importer under Custom Fields > Tools.
 * Create and set a static front page under Settings > Reading.
 * If you plan on using [premium webfonts using Cloud.Typography](https://ucf.github.io/Athena-Framework/getting-started/download-install/#webfont-configuration), ensure that webfonts have been properly configured to a Cloud.Typography CSS Key that [allows access to your environment](https://dashboard.typography.com/user-guide/managing-domains). A Cloud.Typography CSS Key URL can be added via the WordPress Customizer (Appearance > Customize > Web Fonts).
 * Under Appearance > Menus, create and assign a new menu to the "Header Menu" display location.
 * Assign content to the site footer using widgets, under Appearance > Widgets.
 * Configure other site-specific settings from the Theme Customizer.
+* Under Plugins > Advanced Custom Fields: Font Awesome > Settings, ensure "Version" is set to "4.x" and save.
+* _If TinyMCE Advanced is installed:_ Under Settings > TinyMCE Advanced, scroll down to "Administration", click "Import Settings", then upload the settings file for TinyMCE Advanced located in [the child theme's `dev` directory.](https://github.com/UCF/FinAid-Child-Theme/blob/master/dev/tinymce-advanced/settings.json)
+* _If UCF Events is installed:_ Under Settings > UCF Events, update the "UCF Events JSON Feed URL" setting to point to the upcoming feed of the Office of Student Financial Assistance calendar.  The value provided should end in `/upcoming/feed.json`.
+
+NOTE: The UCF WordPress Theme has its own ACF config file which is **not used** by this theme.  If you uploaded the ACF config from the UCF WordPress Theme prior to activating the FinAid Child Theme, you should deactivate the child theme, remove the fields, and then re-activate the child theme.
