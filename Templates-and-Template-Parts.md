@@ -18,7 +18,7 @@ In addition to [templates provided in the parent theme](https://github.com/UCF/U
 ### List
 **Post types:** Page
 
-![Section List template examples on desktop and mobile screens](img/template-section-list.jpg)
+![Section List template examples on desktop and mobile screens](https://raw.githubusercontent.com/wiki/UCF/FinAid-Child-Theme/img/template-section-list.jpg)
 
 The list template displays an existing "list" Section with automatically-generated, affixed sidebar navigation (on smaller screen sizes, the sidebar is shifted above the list, and is not affixed).
 
@@ -36,7 +36,7 @@ The parent theme uses a unique template part system for loading page/post header
 
 ### Default header, no background image/video `(header.php)`
 
-![Default header template part examples on desktop and mobile screens](img/templatepart-header.jpg)
+![Default header template part examples on desktop and mobile screens](https://raw.githubusercontent.com/wiki/UCF/FinAid-Child-Theme/img/templatepart-header.jpg)
 
 The default page header has been modified from the UCF WordPress Theme to display a black textured background behind the page title and subtitle.
 
